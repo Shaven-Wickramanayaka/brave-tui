@@ -1,0 +1,10 @@
+C:\Users\ShavenW\Code\brave-tui\target\debug\deps\ratatui-07921204a8f277c4.d: C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\lib.rs C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\prelude.rs C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets.rs C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\stateful_widget_ref.rs C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\widget_ref.rs C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\init.rs
+
+C:\Users\ShavenW\Code\brave-tui\target\debug\deps\libratatui-07921204a8f277c4.rmeta: C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\lib.rs C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\prelude.rs C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets.rs C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\stateful_widget_ref.rs C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\widget_ref.rs C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\init.rs
+
+C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\lib.rs:
+C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\prelude.rs:
+C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets.rs:
+C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\stateful_widget_ref.rs:
+C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\widgets\widget_ref.rs:
+C:\Users\ShavenW\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ratatui-0.30.0\src\init.rs:
